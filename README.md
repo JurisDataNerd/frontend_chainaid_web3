@@ -409,10 +409,10 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Developer
 
-**Ilham Kurniawan**
+**Fauzan Arisanto**
 
-- GitHub: [@ilhamkrnwan](https://github.com/ilhamkrnwan)
-- Email: support@chainaid.id
+- GitHub: [@JurisDataNErd]([https://github.com/JurisDataNerd])
+- Email: arisantofauzan@gmail.com
 
 ## 🙏 Acknowledgments
 
@@ -421,13 +421,6 @@ This project is licensed under the MIT License.
 - Ethereum community untuk blockchain technology
 - Radix UI untuk component library
 - Semua contributors dan supporters
-
-## 📞 Support
-
-Jika ada pertanyaan atau masalah:
-
-- Email: support@chainaid.id
-- GitHub Issues: [Create an issue](https://github.com/ilhamkrnwan/next-chain-aid/issues)
 
 ---
 
